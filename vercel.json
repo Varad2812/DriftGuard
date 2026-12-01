@@ -3,8 +3,6 @@
   "services": {
     "console": {
       "root": "console",
-      "buildCommand": "",
-      "installCommand": "",
       "outputDirectory": "."
     }
   },
