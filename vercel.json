@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "console": {
+      "root": "console",
+      "framework": null,
+      "buildCommand": "",
+      "installCommand": "",
+      "outputDirectory": "."
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": { "service": "console" } }
+  ]
+}
